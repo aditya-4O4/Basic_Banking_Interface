@@ -17,7 +17,7 @@ def withdraw(balance):
         print("Amount must be greater than 0")
         return 0
     if amount > balance:
-        print("Insufficient funds")
+        print("Insufficient fund")
         return 0
     print(f"${amount:.2f} withdrawn successfully")
     return amount
@@ -95,7 +95,7 @@ def main():
         else:
             print("That is not a valid choice")
 
-    print("Thank you for using the banking program!")
+    print("Thank you for using the banking with us")
 
 
 if __name__ == "__main__":
