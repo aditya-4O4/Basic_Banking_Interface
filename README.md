@@ -1,4 +1,4 @@
-# Basic_Banking_Interface
+# Basic Banking Interface
 This project is a basic banking interface developed using core Python only. The system operates entirely through a command-line interface (CLI) and relies on fundamental Python programming constructs to simulate essential banking and financial operations.
 
 The application follows a menu-driven structure, where users interact with the system by selecting numbered options displayed in the terminal. Core banking functionalities include checking account balance, depositing money, and withdrawing money. These operations are implemented using variables to store account data and conditional statements to validate transactions, ensuring that withdrawals do not exceed the available balance.
